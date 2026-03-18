@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Pixel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <!-- Navbar -->
+    <nav class="flex justify-between items-center p-5 bg-black shadow text-white">
+        <h1 class="text-2xl font-bold cursor-pointer hover:scale-110 transition duration-300">
+            Google Pixel
+        </h1>
+        <ul class="flex gap-6 font-medium">
+
+            <li><a href="index.html"
+                    class="hover:text-black hover:bg-white px-3 py-2 hover:rounded-xl transition duration-300">Home</a>
+            </li>
+            <li><a href="src/pages/about/about.html"
+                    class="hover:text-black hover:bg-white px-3 py-2 hover:rounded-xl transition duration-300">About</a>
+            </li>
+            <li><a href="src/pages/contact/contact.html"
+                    class="hover:text-black hover:bg-white px-3 py-2 hover:rounded-xl transition duration-300">Contact</a>
+            </li>
+            <li><a href="src/pages/signin/signin.html"
+                    class="hover:text-black hover:bg-white px-3 py-2 hover:rounded-xl transition duration-300">Sign
+                    In</a></li>
+            <li><a href="src/pages/signup/signup.html"
+                    class="hover:text-black hover:bg-white px-3 py-2 hover:rounded-xl transition duration-300">Sign
+                    Up</a></li>
+
+
+        </ul>
+
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gray-900 text-white py-20 text-center">
+
+        <h1 class="text-5xl font-bold animate-pulse">
+            Meet the New Pixel Phone
+        </h1>
+
+        <p class="mt-4 text-lg">
+            The smartest and fastest Pixel yet
+        </p>
+
+        <button class="mt-6 bg-white text-black px-8 py-3 rounded font-medium hover:scale-110 transition">
+            Buy Now
+        </button>
+
+    </section>
+
+    <!-- Product Cards -->
+    <section class="grid md:grid-cols-3 gap-8 p-12 bg-black">
+
+        <div
+            class="bg-gray-900 p-6 rounded shadow-lg text-center transform hover:scale-105 hover:shadow-2xl transition duration-300">
+            <img src="asset/images/pixel 9.jpg" class="mx-auto h-60 object-cover rounded">
+            <h2 class="text-xl font-bold mt-4 text-white">Pixel 9</h2>
+            <p class="text-gray-400">Powerful AI smartphone</p>
+        </div>
+
+        <div
+            class="bg-gray-900 p-6 rounded shadow-lg text-center transform hover:scale-105 hover:shadow-2xl transition duration-300">
+            <img src="asset/images/pixel 8.jpg" class="mx-auto h-60 object-cover rounded">
+            <h2 class="text-xl font-bold mt-4 text-white">Pixel 8</h2>
+            <p class="text-gray-400">Best camera experience</p>
+        </div>
+
+        <div
+            class="bg-gray-900 p-6 rounded shadow-lg text-center transform hover:scale-105 hover:shadow-2xl transition duration-300">
+            <img src="asset/images/pixel fold.jpg" class="mx-auto h-60 object-cover rounded">
+            <h2 class="text-xl font-bold mt-4 text-white">Pixel Fold</h2>
+            <p class="text-gray-400">Foldable innovation</p>
+        </div>
+
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-16 bg-gray-900 text-white text-center">
+
+        <h2 class="text-3xl font-bold">Amazing Features</h2>
+
+        <div class="grid md:grid-cols-3 gap-10 mt-10 px-10">
+
+            <div class="bg-gray-800 p-6 rounded shadow">
+                <h3 class="text-xl font-bold">AI Camera</h3>
+                <p>Take stunning photos</p>
+            </div>
+
+            <div class="bg-gray-800 p-6 rounded shadow">
+                <h3 class="text-xl font-bold">Fast Performance</h3>
+                <p>Powered by Google Tensor</p>
+            </div>
+
+            <div class="bg-gray-800 p-6 rounded shadow">
+                <h3 class="text-xl font-bold">Long Battery</h3>
+                <p>All day battery life</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Testimonials (Component 1) -->
+    <section class="p-12 bg-white text-center">
+        <h2 class="text-3xl font-bold mb-8">What Users Say</h2>
+
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="p-6 shadow rounded">Amazing phone 🔥</div>
+            <div class="p-6 shadow rounded">Best camera ever 📸</div>
+            <div class="p-6 shadow rounded">Super fast ⚡</div>
+        </div>
+    </section>
+
+    <!-- Pricing Section (Component 2) -->
+    <section class="p-12 bg-gray-100 text-center">
+        <h2 class="text-3xl font-bold mb-8">Pricing</h2>
+
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="p-6 bg-white shadow rounded">$699</div>
+            <div class="p-6 bg-white shadow rounded">$799</div>
+            <div class="p-6 bg-white shadow rounded">$999</div>
+        </div>
+    </section>
+
+    <!-- Newsletter (Component 3) -->
+    <section class="p-12 bg-black text-white text-center">
+        <h2 class="text-2xl font-bold">Subscribe</h2>
+        <input type="email" placeholder="Enter email" class="mt-4 p-3 rounded text-black">
+        <button class="ml-2 bg-white text-black px-4 py-3 rounded">Join</button>
+    </section>
+
+    <!-- FAQ (Component 4) -->
+    <section class="p-12 bg-white">
+        <h2 class="text-3xl font-bold text-center mb-6">FAQ</h2>
+
+        <div class="space-y-4 max-w-2xl mx-auto">
+            <div class="p-4 shadow rounded font-medium">What is Pixel?</div>
+            <div class="p-4 shadow rounded font-medium">Is it waterproof?</div>
+            <div class="p-4 shadow rounded font-medium">Battery timing?</div>
+        </div>
+    </section>
+
+    <!-- Stats (Component 5) -->
+    <section class="p-12 bg-gray-900 text-white text-center">
+        <div class="grid md:grid-cols-3 gap-6">
+            <div>
+                <h2 class="text-3xl font-bold">1M+</h2>
+                <p>Users</p>
+            </div>
+            <div>
+                <h2 class="text-3xl font-bold">50+</h2>
+                <p>Countries</p>
+            </div>
+            <div>
+                <h2 class="text-3xl font-bold">4.9⭐</h2>
+                <p>Rating</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- JavaScript Section -->
+    <section class="p-12 text-center">
+
+        <h2 class="text-3xl font-bold text-gray-900">Project Information</h2>
+
+        <p class="mt-4">Project Name: <span id="projectName"></span></p>
+        <p>Total Products: <span id="totalProducts"></span></p>
+        <p>Available: <span id="availability"></span></p>
+        <p>Phone Models: <span id="models"></span></p>
+        <p>Company: <span id="companyInfo"></span></p>
+
+        <button id="summaryBtn" class="mt-6 bg-black text-white px-6 py-3 rounded hover:scale-110 transition">
+            Show Project Summary
+        </button>
+
+        <p id="result" class="mt-6 text-xl font-semibold"></p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white text-center p-6">
+
+        <p>© 2026 Google Pixel Clone | All Rights Reserved</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Pixel</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/flowbite@1.6.5/dist/flowbite.min.js"></script>
+
+</head>
+
+<body class="bg-gray-200">
+
+    <!-- Navbar -->
+    <nav class="bg-black text-white shadow p-5 flex justify-between items-center ">
+
+        <h1 class="text-2xl font-bold">Google Pixel</h1>
+
+        <ul class="flex gap-6">
+            <li><a href="../../../index.html"
+                    class="hover:text-black hover:bg-white px-3 py-2 hover:rounded-2xl transition duration-300">Home</a>
+            </li>
+            <li><a href="../about/about.html"
+                    class="hover:text-black hover:bg-white px-3 py-2 hover:rounded-2xl transition duration-300">About</a>
+            </li>
+            <li><a href="../contact/contact.html"
+                    class="hover:text-black hover:bg-white px-3 py-2 hover:rounded-2xl transition duration-300">Contact</a>
+            </li>
+            <li><a href="../signin/signin.html"
+                    class="hover:text-black hover:bg-white px-3 py-2 hover:rounded-2xl transition duration-300">Sign
+                    In</a></li>
+            <li><a href="../signup/signup.html"
+                    class="hover:text-black hover:bg-white px-3 py-2 hover:rounded-2xl transition duration-300">Sign
+                    Up</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="flex justify-center items-center min-h-screen p-6">
+
+        <form id="contactForm" action="https://formspree.io/f/yourFormID" method="POST"
+            class="bg-white shadow-lg rounded-lg p-8 w-full max-w-lg space-y-4">
+
+            <h2 class="text-2xl font-bold text-center mb-4">Contact Us</h2>
+
+            <!-- Name -->
+            <div>
+                <label class="block mb-1 font-medium">Your Name</label>
+                <input type="text" id="name" name="name"
+                    class="w-full border p-2 rounded focus:ring-2 focus:ring-black">
+            </div>
+
+            <!-- Email -->
+            <div>
+                <label class="block mb-1 font-medium">Your Email</label>
+                <input type="email" id="email" name="email"
+                    class="w-full border p-2 rounded focus:ring-2 focus:ring-black">
+            </div>
+
+            <!-- Message -->
+            <div>
+                <label class="block mb-1 font-medium">Message</label>
+                <textarea id="message" name="message"
+                    class="w-full border p-2 rounded focus:ring-2 focus:ring-black"></textarea>
+            </div>
+
+            <!-- Checkbox (Flowbite Component 1) -->
+            <div class="flex items-center">
+                <input id="remember" type="checkbox" class="w-4 h-4 text-black border-gray-300 rounded">
+                <label for="remember" class="ml-2 text-sm">Agree to terms</label>
+            </div>
+
+            <!-- Button (Flowbite Component 2) -->
+            <button type="submit" class="w-full bg-black text-white py-2 rounded hover:bg-gray-700 transition">
+                Send Message
+            </button>
+
+            <p id="errorMsg" class="text-red-500 text-sm"></p>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white text-center p-4">
+        <p>© 2026 Google Pixel Clone</p>
+    </footer>
+
+    <script>
+        const form = document.getElementById("contactForm");
+        const errorMsg = document.getElementById("errorMsg");
+
+        form.addEventListener("submit", function (e) {
+
+            let name = document.getElementById("name").value.trim();
+            let email = document.getElementById("email").value.trim();
+            let message = document.getElementById("message").value.trim();
+
+            if (name === "" || email === "" || message === "") {
+                e.preventDefault();
+                errorMsg.innerText = "All fields are required!";
+                return;
+            }
+
+            let emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+
+            if (!email.match(emailPattern)) {
+                e.preventDefault();
+                errorMsg.innerText = "Enter a valid email!";
+                return;
+            }
+
+        });
+    </script>
+
+</body>
+
+</html>
